@@ -11,9 +11,9 @@ export default function AboutPage() {
          <Link href="/" className="text-gray-700 hover:text-yellow-600">
               Home
             </Link>
-             <Link href="#product" className="text-gray-700 hover:text-yellow-600">
+             {/* <Link href="#product" className="text-gray-700 hover:text-yellow-600">
               Product
-            </Link>
+            </Link> */}
         <motion.h1
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
