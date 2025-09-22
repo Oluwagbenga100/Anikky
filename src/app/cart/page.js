@@ -14,7 +14,7 @@ export default function CartPage() {
     }, 0);
 
   const handleWhatsAppOrder = () => {
-    const number = "07014877670";
+    const number = "+2347014877670";
     const items = cart
       .map(
         (item) =>
